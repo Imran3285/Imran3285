@@ -39,3 +39,5 @@ handled under GDPR-style rules.
 ### 📫 Contact
 
 Open to Data Analyst and Business / Data Consultant roles, with a particular interest in health services in Ireland and the UK.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-imran00286-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran00286/)
