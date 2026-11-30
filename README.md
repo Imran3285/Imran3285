@@ -4,7 +4,7 @@
 📍 Lahore, Pakistan · Applying for data analyst roles in Ireland and the UK, with a focus on health services (HSE / NHS)
 
 I take data requests from departments across LUMS, including the Vice Chancellor's Office,
-Development, the planning office (QS Rankings) and the academic schools. I answer them with **SQL on a
+Development, the planning office and the academic schools. I answer them with **SQL on a
 44,000+ record alumni database**, check the numbers, and **present the findings to senior management**.
 In four months that covered country analytics studies, guest-list validation for a 500+ guest New York gala,
 sponsor targeting, and a requirements specification for the alumni portal, all done with confidential data
