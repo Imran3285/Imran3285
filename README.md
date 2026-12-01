@@ -1,7 +1,7 @@
 ## Hi, I'm Muhammad Imran 👋
 
 **Data & analytics · Associate, Alumni Relations at LUMS** · MSc Data Science for Business · BSc Electrical and Electronics Engineering
- · Applying for data analyst roles in Ireland and the UK, with a focus on health services (HSE / NHS)
+ · Applying for data analyst roles in Ireland, with a focus on health services (HSE / NHS)
 
 I take data requests from departments across LUMS, including the Vice Chancellor's Office,
 Development, the planning office and the academic schools. I answer them with **SQL on a
