@@ -27,7 +27,7 @@ handled under GDPR-style rules.
 
 ### 🧰 Tools
 
-**SQL** (T-SQL · Azure SQL Database · PostgreSQL) · **Python** (pandas, scikit-learn, Matplotlib) · **Power BI** · **Excel** · R · FastAPI · Git
+**SQL** (T-SQL · Azure SQL Database · PostgreSQL) · **Python** (pandas, scikit-learn, Matplotlib) · **Power BI** · **Excel** · R · FastAPI · Azure · Git
 
 ### 💼 How I work
 
